@@ -96,6 +96,30 @@ mark {
   margin-top: 2.5em;
 }
 
+/* Social media links: put <ul class="socials"> around your <li><a> links */
+.socials {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+  display: flex;
+  flex-wrap: wrap;          /* wrap onto a new line on narrow phones */
+  gap: 1.2em;
+  justify-content: center;
+}
+
+.socials li {
+  margin: 0;
+}
+
+.socials a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.socials a:hover {
+  text-decoration: underline;
+}
+
 /* ---------- 3. Navigation bar ---------- */
 nav {
   display: flex;

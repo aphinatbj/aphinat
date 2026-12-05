@@ -11,6 +11,7 @@
   --background: #fbfaf7;
   --accent: #b3402d;        /* links and highlights */
   --line: #e4e1da;          /* thin dividers */
+  --mark: #f6dcc4;          /* background of highlighted <mark> text */
   --max-width: 42rem;       /* comfortable reading width */
 
   /* Fonts with Thai and Japanese fallbacks, since the site will be in three languages */
@@ -27,6 +28,7 @@
     --background: #17181a;
     --accent: #f08a72;
     --line: #2e3034;
+    --mark: #5a3a24;
   }
 }
 
@@ -78,6 +80,19 @@ a {
 
 a:hover {
   text-decoration-thickness: 2px;
+}
+
+/* Highlighted phrases: wrap text in <mark>...</mark> */
+mark {
+  background: var(--mark);
+  color: inherit;
+  padding: 0.05em 0.3em;
+  border-radius: 0.2em;
+}
+
+/* A paragraph that stands out, with extra space above it */
+.highlight {
+  margin-top: 2.5em;
 }
 
 /* ---------- 3. Navigation bar ---------- */

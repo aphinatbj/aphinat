@@ -92,6 +92,7 @@ mark {
 
 /* A paragraph that stands out, with extra space above it */
 .highlight {
+  text-align: center;
   margin-top: 2.5em;
 }
 

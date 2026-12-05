@@ -120,6 +120,28 @@ mark {
   text-decoration: underline;
 }
 
+/* Intro: round portrait photo beside the name (home page) */
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 2rem 0 1rem;
+}
+
+.intro h1 {
+  margin: 0;
+}
+
+.portrait {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;       /* makes the square photo a circle */
+  object-fit: cover;
+  object-position: center top;
+  border: 3px solid var(--mark);
+  flex-shrink: 0;           /* stops the photo getting squashed */
+}
+
 /* ---------- 3. Navigation bar ---------- */
 nav {
   display: flex;
@@ -215,5 +237,10 @@ footer .email {
 
   h1 {
     font-size: 1.8rem;
+  }
+
+  .portrait {
+    width: 100px;
+    height: 100px;
   }
 }
